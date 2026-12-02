@@ -1,0 +1,13 @@
+{
+  "name": "Compliora — Research Compliance",
+  "short_name": "Compliora",
+  "description": "Compliance made simple for research analysts and firms.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#fafbff",
+  "theme_color": "#4356d6",
+  "icons": [
+    { "src": "assets/favicon/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/favicon/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
