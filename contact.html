@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Us | Compliora</title>
+  <meta name="description" content="Get in touch or book a free consultation with our research analyst compliance team." />
+  <meta name="theme-color" content="#4356d6" />
+  <meta property="og:title" content="Contact Us | Compliora" />
+  <meta property="og:description" content="Get in touch or book a free consultation with our research analyst compliance team." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo-mark.svg" />
+  <meta property="og:site_name" content="Compliora" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500&family=Roboto:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <script>document.documentElement.classList.replace("no-js", "js");</script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ============ Header ============ -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="logo" aria-label="Compliora home">
+        <img src="assets/icons/logo-mark.svg" alt="" class="logo__icon" width="46" height="46" />
+        <span class="logo__word"><span class="logo__text">Compli<span>ora</span></span><span class="logo__tag">Research Compliance</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Home</a></li>
+          <li><a href="about.html" class="nav__link">About Us</a></li>
+          <li><a href="services.html" class="nav__link">Our Services</a></li>
+          <li><a href="pricing.html" class="nav__link">Pricing</a></li>
+          <li><a href="faq.html" class="nav__link">FAQ</a></li>
+          <li><a href="contact.html" class="nav__link is-active" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a href="contact.html" class="btn btn--primary header__cta">
+          <img src="assets/icons/phone.svg" alt="" width="26" height="26" class="btn__icon" />
+          Contact Us
+        </a>
+        <button type="button" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+          <img src="assets/icons/menu.svg" alt="" width="34" height="34" />
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ Mobile / tablet drawer ============ -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__backdrop" data-close></div>
+    <aside class="drawer__panel" role="dialog" aria-modal="true" aria-label="Menu">
+      <div class="drawer__top">
+        <a href="index.html" class="logo logo--sm" aria-label="Compliora home">
+          <img src="assets/icons/logo-mark.svg" alt="" class="logo__icon" width="34" height="34" />
+          <span class="logo__word"><span class="logo__text">Compli<span>ora</span></span></span>
+        </a>
+        <button type="button" class="drawer__close" aria-label="Close menu" data-close>
+          <img src="assets/icons/close.svg" alt="" width="32" height="32" />
+        </button>
+      </div>
+      <div class="drawer__body">
+        <ul class="drawer__list">
+          <li><a href="index.html" class="drawer__link"><span class="drawer__icon" data-icon="home"></span>Home</a></li>
+          <li><a href="about.html" class="drawer__link"><span class="drawer__icon" data-icon="about"></span>About Us</a></li>
+          <li><a href="services.html" class="drawer__link"><span class="drawer__icon" data-icon="services"></span>Our Services</a></li>
+          <li><a href="pricing.html" class="drawer__link"><span class="drawer__icon" data-icon="pricing"></span>Pricing</a></li>
+          <li><a href="faq.html" class="drawer__link"><span class="drawer__icon" data-icon="faq"></span>FAQ</a></li>
+          <li><a href="contact.html" class="drawer__link is-active" aria-current="page"><span class="drawer__icon" data-icon="contact"></span>Contact</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn--primary btn--block">
+          <img src="assets/icons/phone.svg" alt="" width="26" height="26" class="btn__icon" />
+          Contact Us
+        </a>
+      </div>
+    </aside>
+  </div>
+
+  <main id="main">
+
+    <section class="page-hero" aria-labelledby="page-title">
+      <span class="hero__glow" aria-hidden="true"></span>
+      <canvas class="hero__canvas" data-three="network" data-globe="false" data-density="0.75" aria-hidden="true"></canvas>
+      <div class="page-hero__inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb" data-reveal>
+          <a href="index.html">Home</a><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-chevron-right"/></svg><span aria-current="page">Contact</span>
+        </nav>
+        <h1 id="page-title" data-reveal style="--d:.1s">Let’s Talk <span class="highlight">Compliance</span></h1>
+        <p class="lead" data-reveal style="--d:.2s">Send us a message or book a free 30-minute consultation. We usually reply within one business day.</p>
+        
+      </div>
+    </section>
+
+    <section class="section" aria-label="Contact details and form">
+      <div class="container contact-grid">
+        <div class="info-list">
+          <a class="info-card" href="mailto:hello@example.com" data-reveal="left">
+            <span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-mail"/></svg></span>
+            <div><h3>Email Us</h3><p>hello@example.com</p></div>
+          </a>
+          <a class="info-card" href="tel:+910000000000" data-reveal="left" style="--d:.08s">
+            <span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-phone"/></svg></span>
+            <div><h3>Call Us</h3><p>+91 00000 00000</p></div>
+          </a>
+          <div class="info-card" data-reveal="left" style="--d:.16s">
+            <span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-pin"/></svg></span>
+            <div><h3>Office</h3><p>Your office address,<br />City, State, PIN</p></div>
+          </div>
+          <div class="info-card" data-reveal="left" style="--d:.24s">
+            <span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-clock"/></svg></span>
+            <div style="flex:1"><h3>Office Hours</h3>
+              <div class="hours"><div><span>Mon – Fri</span><span>9:30 AM – 6:30 PM</span></div><div><span>Saturday</span><span>10:00 AM – 2:00 PM</span></div><div><span>Sunday</span><span>Closed</span></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card" data-reveal="right">
+          <form id="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+            <h2>Send Us A Message</h2>
+            <p>Fields marked <span class="req" style="color:var(--c-danger)">*</span> are required.</p>
+            <input type="hidden" name="form-name" value="contact" />
+            <p class="hp"><label>Leave empty <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="f-name">Full Name <span class="req">*</span></label>
+                <input id="f-name" name="fullname" type="text" autocomplete="name" required minlength="2" aria-describedby="e-name" />
+                <span class="field__error" id="e-name"></span>
+              </div>
+              <div class="field">
+                <label for="f-email">Email <span class="req">*</span></label>
+                <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="e-email" />
+                <span class="field__error" id="e-email"></span>
+              </div>
+              <div class="field">
+                <label for="f-phone">Phone</label>
+                <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+91" aria-describedby="e-phone" />
+                <span class="field__error" id="e-phone"></span>
+              </div>
+              <div class="field">
+                <label for="f-type">I Am A</label>
+                <select id="f-type" name="clientType">
+                  <option value="individual">Independent research analyst</option><option value="firm">Research firm</option><option value="applicant">New applicant (not yet registered)</option><option value="other">Other</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="f-topic">Enquiry Type</label>
+                <select id="f-topic" name="topic">
+                  <option value="general">General question</option><option value="consultation">Book a free consultation</option><option value="quote">Request a quote</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="f-service">Service Of Interest</label>
+                <select id="f-service" name="service">
+                  <option value="">Not sure yet</option><option value="registration">Research Analyst Registration</option><option value="filings">Regulatory Filings & Reporting</option><option value="audit">Compliance Audits</option><option value="policy">Policies & Documentation</option><option value="training">Compliance Training</option><option value="advisory">Ongoing Advisory</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="f-date">Preferred Date</label>
+                <input id="f-date" name="date" type="date" />
+              </div>
+              <div class="field">
+                <label for="f-time">Preferred Time</label>
+                <select id="f-time" name="time">
+                  <option value="">Any time</option><option value="morning">Morning (10 AM – 12 PM)</option><option value="afternoon">Afternoon (12 – 3 PM)</option><option value="evening">Evening (3 – 6 PM)</option>
+                </select>
+              </div>
+              <div class="field field--full">
+                <label for="f-msg">Message <span class="req">*</span></label>
+                <textarea id="f-msg" name="message" required minlength="10" maxlength="1000" placeholder="Tell us a little about your practice and what you need help with." aria-describedby="e-msg"></textarea>
+                <div class="field__meta"><span class="field__error" id="e-msg"></span><span class="field__count">0/1000</span></div>
+              </div>
+              <div class="field field--full">
+                <label class="check"><input type="checkbox" name="consent" required aria-describedby="e-consent" />I agree to be contacted about my enquiry. We never share your details.</label>
+                <span class="field__error" id="e-consent"></span>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn--primary">Send Message <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-arrow-right"/></svg></button>
+              <p class="form-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+
+          <div class="form-success" hidden tabindex="-1" role="status">
+            <div class="form-success__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg></div>
+            <h2>Thank You, <span class="form-success__name"></span>!</h2>
+            <p>Your message is on its way. A member of our team will get back to you within one business day.</p>
+            <p class="form-success__demo" hidden>Demo mode: forms are sent only on the deployed site (Netlify Forms). Nothing was submitted locally.</p>
+            <button type="button" class="btn btn--outline form-success__again">Send Another Message</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section section--tint" aria-labelledby="faq-title">
+      <div class="container">
+
+        <div class="section-head" data-reveal>
+          <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-search"/></svg>FAQ</span>
+          <h2 class="h2" id="faq-title">Before You <span class="text-primary">Reach Out</span></h2>
+          
+        </div>
+        <div data-reveal>
+          <div class="accordion" data-single>
+            <div class="accordion__item is-open" data-cat="registration">
+              <h3><button type="button" class="accordion__trigger" aria-expanded="true" aria-controls="fq-0" id="fq-t0">Who Needs To Register As A Research Analyst?<span class="accordion__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-plus"/></svg></span></button></h3>
+              <div class="accordion__panel" id="fq-0" role="region" aria-labelledby="fq-t0" style="max-height:400px"><p>Generally, anyone who publishes research reports, makes buy, sell or hold recommendations, or offers price targets on securities to the public needs to register with the market regulator. On a free discovery call we look at your activities and confirm exactly what applies to you.</p></div>
+            </div>
+            <div class="accordion__item" data-cat="registration">
+              <h3><button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="fq-1" id="fq-t1">How Long Does The Registration Process Take?<span class="accordion__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-plus"/></svg></span></button></h3>
+              <div class="accordion__panel" id="fq-1" role="region" aria-labelledby="fq-t1"><p>It depends on the regulator's review, but we usually submit applications within 2–3 weeks of receiving complete documents. We then track the application and respond to any queries on your behalf.</p></div>
+            </div>
+            <div class="accordion__item" data-cat="account">
+              <h3><button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="fq-2" id="fq-t2">How Will I Communicate With My Compliance Team?<span class="accordion__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-plus"/></svg></span></button></h3>
+              <div class="accordion__panel" id="fq-2" role="region" aria-labelledby="fq-t2"><p>By email, scheduled calls and a shared document workspace. Firm clients also get a dedicated compliance manager.</p></div>
+            </div>
+            <div class="accordion__item" data-cat="account">
+              <h3><button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="fq-3" id="fq-t3">Is My Data Kept Confidential?<span class="accordion__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-plus"/></svg></span></button></h3>
+              <div class="accordion__panel" id="fq-3" role="region" aria-labelledby="fq-t3"><p>Yes. Documents are stored in access-controlled systems, shared only with your assigned team and never disclosed without your consent.</p></div>
+            </div>
+          </div></div>
+        <p class="accordion-more"><a href="faq.html" class="link-arrow">See All Questions <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-arrow-right"/></svg></a></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="logo" aria-label="Compliora home">
+            <img src="assets/icons/logo-mark.svg" alt="" class="logo__icon" width="44" height="44" />
+            <span class="logo__word"><span class="logo__text">Compli<span>ora</span></span><span class="logo__tag">Research Compliance</span></span>
+          </a>
+          <p class="footer__about">Compliance made simple for research analysts and firms, from registration to audit-ready reporting.</p>
+          <div class="socials">
+            <a href="#" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-linkedin"/></svg></a>
+            <a href="#" aria-label="X (Twitter)"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-twitter"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-instagram"/></svg></a>
+            <a href="#" aria-label="YouTube"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-youtube"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h2 class="footer__title">Company</h2>
+          <ul class="footer__links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__title">Services</h2>
+          <ul class="footer__links">
+            <li><a href="services.html#registration">Registration</a></li>
+            <li><a href="services.html#filings">Filings &amp; Reporting</a></li>
+            <li><a href="services.html#audit">Compliance Audits</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__title">Stay Updated</h2>
+          <ul class="footer__contact">
+            <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-mail"/></svg><a href="mailto:hello@example.com">hello@example.com</a></li>
+            <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-phone"/></svg><span>+91 00000 00000</span></li>
+          </ul>
+          <form class="newsletter" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+            <input type="hidden" name="form-name" value="newsletter" />
+            <p class="hp"><label>Leave empty <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+            <label for="nl-email" class="visually-hidden">Email address</label>
+            <div class="newsletter__row">
+              <input id="nl-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required />
+              <button type="submit" class="btn btn--primary">Subscribe</button>
+            </div>
+            <p class="newsletter__note" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> Compliora. All rights reserved.</p>
+        <nav aria-label="Footer">
+          <a href="faq.html">Help Center</a>
+          <a href="contact.html?topic=consultation">Book A Consultation</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="to-top" aria-label="Back to top"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-arrow-up"/></svg></button>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

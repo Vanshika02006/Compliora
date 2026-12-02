@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pricing | Compliora</title>
+  <meta name="description" content="Monthly or annual compliance plans for independent research analysts and firms. No hidden fees." />
+  <meta name="theme-color" content="#4356d6" />
+  <meta property="og:title" content="Pricing | Compliora" />
+  <meta property="og:description" content="Monthly or annual compliance plans for independent research analysts and firms. No hidden fees." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo-mark.svg" />
+  <meta property="og:site_name" content="Compliora" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500&family=Roboto:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <script>document.documentElement.classList.replace("no-js", "js");</script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ============ Header ============ -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="logo" aria-label="Compliora home">
+        <img src="assets/icons/logo-mark.svg" alt="" class="logo__icon" width="46" height="46" />
+        <span class="logo__word"><span class="logo__text">Compli<span>ora</span></span><span class="logo__tag">Research Compliance</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Home</a></li>
+          <li><a href="about.html" class="nav__link">About Us</a></li>
+          <li><a href="services.html" class="nav__link">Our Services</a></li>
+          <li><a href="pricing.html" class="nav__link is-active" aria-current="page">Pricing</a></li>
+          <li><a href="faq.html" class="nav__link">FAQ</a></li>
+          <li><a href="contact.html" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a href="contact.html" class="btn btn--primary header__cta">
+          <img src="assets/icons/phone.svg" alt="" width="26" height="26" class="btn__icon" />
+          Contact Us
+        </a>
+        <button type="button" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+          <img src="assets/icons/menu.svg" alt="" width="34" height="34" />
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ Mobile / tablet drawer ============ -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__backdrop" data-close></div>
+    <aside class="drawer__panel" role="dialog" aria-modal="true" aria-label="Menu">
+      <div class="drawer__top">
+        <a href="index.html" class="logo logo--sm" aria-label="Compliora home">
+          <img src="assets/icons/logo-mark.svg" alt="" class="logo__icon" width="34" height="34" />
+          <span class="logo__word"><span class="logo__text">Compli<span>ora</span></span></span>
+        </a>
+        <button type="button" class="drawer__close" aria-label="Close menu" data-close>
+          <img src="assets/icons/close.svg" alt="" width="32" height="32" />
+        </button>
+      </div>
+      <div class="drawer__body">
+        <ul class="drawer__list">
+          <li><a href="index.html" class="drawer__link"><span class="drawer__icon" data-icon="home"></span>Home</a></li>
+          <li><a href="about.html" class="drawer__link"><span class="drawer__icon" data-icon="about"></span>About Us</a></li>
+          <li><a href="services.html" class="drawer__link"><span class="drawer__icon" data-icon="services"></span>Our Services</a></li>
+          <li><a href="pricing.html" class="drawer__link is-active" aria-current="page"><span class="drawer__icon" data-icon="pricing"></span>Pricing</a></li>
+          <li><a href="faq.html" class="drawer__link"><span class="drawer__icon" data-icon="faq"></span>FAQ</a></li>
+          <li><a href="contact.html" class="drawer__link"><span class="drawer__icon" data-icon="contact"></span>Contact</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn--primary btn--block">
+          <img src="assets/icons/phone.svg" alt="" width="26" height="26" class="btn__icon" />
+          Contact Us
+        </a>
+      </div>
+    </aside>
+  </div>
+
+  <main id="main">
+
+    <section class="page-hero" aria-labelledby="page-title">
+      <span class="hero__glow" aria-hidden="true"></span>
+      <canvas class="hero__canvas" data-three="network" data-globe="false" data-density="0.75" aria-hidden="true"></canvas>
+      <div class="page-hero__inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb" data-reveal>
+          <a href="index.html">Home</a><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-chevron-right"/></svg><span aria-current="page">Pricing</span>
+        </nav>
+        <h1 id="page-title" data-reveal style="--d:.1s">Plans That <span class="highlight">Grow</span> With You</h1>
+        <p class="lead" data-reveal style="--d:.2s">Start with what you need today and upgrade as your practice grows. Every plan includes a free onboarding call.</p>
+        
+      </div>
+    </section>
+
+    <section class="section" aria-label="Plans">
+      <div class="container">
+
+        <div data-billing>
+          <div class="billing" data-reveal>
+            <button type="button" class="billing-label is-active" data-period="monthly">Monthly</button>
+            <button type="button" class="billing-switch" role="switch" aria-checked="false" aria-label="Bill annually"></button>
+            <button type="button" class="billing-label" data-period="annual">Annually <span class="billing-save">Save 20%</span></button>
+          </div>
+          <div class="plans">
+            <article class="plan" data-reveal style="--d:0s">
+              
+              <h3 class="plan__name">Starter</h3>
+              <p class="plan__desc">For newly registered independent analysts.</p>
+              <p class="plan__price"><span class="plan__currency">₹</span><span class="plan__amount" data-monthly="4,999" data-annual="3,999">4,999</span><span class="plan__period" data-period-text>/month</span></p>
+              <ul class="plan__features">
+                <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg>Registration guidance call</li>
+                <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg>Annual compliance calendar</li>
+                <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg>Filing reminders</li>
+                <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg>Email support (48h)</li>
+                <li class="is-off"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-x"/></svg>Filings prepared for you</li>
+                <li class="is-off"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-x"/></svg>Dedicated compliance manager</li>
+              </ul>
+              <a href="contact.html?service=registration&amp;plan=starter" class="btn btn--primary">Get Started</a>
+            </article>
+            <article class="plan plan--featured" data-reveal style="--d:0.12s">
+              <span class="plan__badge">Most Popular</span>
+              <h3 class="plan__name">Professional</h3>
+              <p class="plan__desc">For active analysts publishing regularly.</p>
+              <p class="plan__price"><span class="plan__currency">₹</span><span class="plan__amount" data-monthly="9,999" data-annual="7,999">9,999</span><span class="plan__period" data-period-text>/month</span></p>
+              <ul class="plan__features">
+                <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg>Everything in Starter</li>
+                <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg>All periodic filings handled</li>
+                <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg>Policy & disclosure templates</li>
+                <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg>Half-yearly compliance review</li>
+                <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg>Priority support (24h)</li>
+                <li class="is-off"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-x"/></svg>Dedicated compliance manager</li>
+              </ul>
+              <a href="contact.html?service=registration&amp;plan=professional" class="btn btn--outline">Get Started</a>
+            </article>
+            <article class="plan" data-reveal style="--d:0.24s">
+              
+              <h3 class="plan__name">Firm</h3>
+              <p class="plan__desc">For research firms and growing teams.</p>
+              <p class="plan__price"><span class="plan__currency">₹</span><span class="plan__amount" data-monthly="19,999" data-annual="15,999">19,999</span><span class="plan__period" data-period-text>/month</span></p>
+              <ul class="plan__features">
+                <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg>Everything in Professional</li>
+                <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg>Dedicated compliance manager</li>
+                <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg>Multi-analyst onboarding</li>
+                <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg>Team training sessions</li>
+                <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg>Audit & inspection support</li>
+
+              </ul>
+              <a href="contact.html?service=advisory&amp;plan=firm" class="btn btn--primary">Get Started</a>
+            </article>
+          </div>
+          <p class="pricing-note">Prices exclude GST. Registration filing is quoted separately.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" aria-labelledby="compare-title">
+      <div class="container">
+
+        <div class="section-head" data-reveal>
+          <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-clipboard"/></svg>Compare</span>
+          <h2 class="h2" id="compare-title">Compare <span class="text-primary">Plans</span></h2>
+          
+        </div>
+        <div class="compare-wrap" data-reveal tabindex="0" role="region" aria-label="Plan comparison table">
+          <table class="compare">
+            <thead><tr><th scope="col">Features</th><th scope="col">Starter</th><th scope="col">Professional</th><th scope="col">Firm</th></tr></thead>
+            <tbody>
+              <tr class="group"><td colspan="4">Registration & Setup</td></tr>
+              <tr><th scope="row" style="font-weight:400">Registration guidance call</th><td><span class="yes"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg><span class="visually-hidden">Included</span></span></td><td><span class="yes"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg><span class="visually-hidden">Included</span></span></td><td><span class="yes"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg><span class="visually-hidden">Included</span></span></td></tr>
+              <tr><th scope="row" style="font-weight:400">Document checklist & review</th><td><span class="yes"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg><span class="visually-hidden">Included</span></span></td><td><span class="yes"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg><span class="visually-hidden">Included</span></span></td><td><span class="yes"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg><span class="visually-hidden">Included</span></span></td></tr>
+              <tr><th scope="row" style="font-weight:400">Policy & disclosure templates</th><td><span class="no"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-x"/></svg><span class="visually-hidden">Not included</span></span></td><td><span class="yes"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg><span class="visually-hidden">Included</span></span></td><td><span class="yes"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg><span class="visually-hidden">Included</span></span></td></tr>
+              <tr class="group"><td colspan="4">Ongoing Compliance</td></tr>
+              <tr><th scope="row" style="font-weight:400">Compliance calendar & reminders</th><td><span class="yes"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg><span class="visually-hidden">Included</span></span></td><td><span class="yes"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg><span class="visually-hidden">Included</span></span></td><td><span class="yes"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg><span class="visually-hidden">Included</span></span></td></tr>
+              <tr><th scope="row" style="font-weight:400">Periodic filings prepared for you</th><td><span class="no"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-x"/></svg><span class="visually-hidden">Not included</span></span></td><td><span class="yes"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg><span class="visually-hidden">Included</span></span></td><td><span class="yes"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg><span class="visually-hidden">Included</span></span></td></tr>
+              <tr><th scope="row" style="font-weight:400">Compliance reviews</th><td>—</td><td>Half-yearly</td><td>Quarterly</td></tr>
+              <tr><th scope="row" style="font-weight:400">Audit & inspection support</th><td><span class="no"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-x"/></svg><span class="visually-hidden">Not included</span></span></td><td>Add-on</td><td><span class="yes"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg><span class="visually-hidden">Included</span></span></td></tr>
+              <tr class="group"><td colspan="4">Support</td></tr>
+              <tr><th scope="row" style="font-weight:400">Response time</th><td>48h</td><td>24h</td><td>Same day</td></tr>
+              <tr><th scope="row" style="font-weight:400">Dedicated compliance manager</th><td><span class="no"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-x"/></svg><span class="visually-hidden">Not included</span></span></td><td><span class="no"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-x"/></svg><span class="visually-hidden">Not included</span></span></td><td><span class="yes"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-check"/></svg><span class="visually-hidden">Included</span></span></td></tr>
+              <tr><th scope="row" style="font-weight:400">Analysts covered</th><td>1</td><td>1</td><td>Up to 10</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" aria-labelledby="faq-title">
+      <div class="container">
+
+        <div class="section-head" data-reveal>
+          <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-search"/></svg>FAQ</span>
+          <h2 class="h2" id="faq-title">Pricing <span class="text-primary">Questions</span></h2>
+          
+        </div>
+        <div data-reveal>
+          <div class="accordion" data-single>
+            <div class="accordion__item is-open" data-cat="pricing">
+              <h3><button type="button" class="accordion__trigger" aria-expanded="true" aria-controls="fq-0" id="fq-t0">Is There A Setup Or Onboarding Fee?<span class="accordion__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-plus"/></svg></span></button></h3>
+              <div class="accordion__panel" id="fq-0" role="region" aria-labelledby="fq-t0" style="max-height:400px"><p>No hidden fees. Plans are billed monthly or annually. Registration filing is quoted separately because it depends on your situation, and you'll see the quote before anything starts.</p></div>
+            </div>
+            <div class="accordion__item" data-cat="pricing">
+              <h3><button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="fq-1" id="fq-t1">Can I Switch Plans Later?<span class="accordion__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-plus"/></svg></span></button></h3>
+              <div class="accordion__panel" id="fq-1" role="region" aria-labelledby="fq-t1"><p>Yes. You can upgrade or downgrade at any time, and the change applies from your next billing cycle.</p></div>
+            </div>
+            <div class="accordion__item" data-cat="pricing">
+              <h3><button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="fq-2" id="fq-t2">Do You Offer Refunds?<span class="accordion__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-plus"/></svg></span></button></h3>
+              <div class="accordion__panel" id="fq-2" role="region" aria-labelledby="fq-t2"><p>Monthly plans can be cancelled any time before the next cycle. Annual plans can be refunded pro-rata within the first 30 days.</p></div>
+            </div>
+          </div></div>
+        <p class="accordion-more"><a href="faq.html" class="link-arrow">See All Questions <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-arrow-right"/></svg></a></p>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta section--tint" aria-label="Get started">
+      <div class="container">
+        <div class="cta__box" data-reveal="zoom">
+          <img src="assets/icons/chevrons.svg" alt="" class="cta__chev" aria-hidden="true" />
+          <h2 class="h2">Not Sure Which Plan Fits?</h2>
+          <p>Tell us about your practice and we'll recommend the right plan. It's free and there's no obligation.</p>
+          <div class="cta__actions">
+            <a href="contact.html?topic=consultation" class="btn btn--light">Book A Consultation <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-arrow-right"/></svg></a>
+            <a href="pricing.html" class="btn btn--ghost-light">View Pricing</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="logo" aria-label="Compliora home">
+            <img src="assets/icons/logo-mark.svg" alt="" class="logo__icon" width="44" height="44" />
+            <span class="logo__word"><span class="logo__text">Compli<span>ora</span></span><span class="logo__tag">Research Compliance</span></span>
+          </a>
+          <p class="footer__about">Compliance made simple for research analysts and firms, from registration to audit-ready reporting.</p>
+          <div class="socials">
+            <a href="#" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-linkedin"/></svg></a>
+            <a href="#" aria-label="X (Twitter)"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-twitter"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-instagram"/></svg></a>
+            <a href="#" aria-label="YouTube"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-youtube"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h2 class="footer__title">Company</h2>
+          <ul class="footer__links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__title">Services</h2>
+          <ul class="footer__links">
+            <li><a href="services.html#registration">Registration</a></li>
+            <li><a href="services.html#filings">Filings &amp; Reporting</a></li>
+            <li><a href="services.html#audit">Compliance Audits</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__title">Stay Updated</h2>
+          <ul class="footer__contact">
+            <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-mail"/></svg><a href="mailto:hello@example.com">hello@example.com</a></li>
+            <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-phone"/></svg><span>+91 00000 00000</span></li>
+          </ul>
+          <form class="newsletter" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+            <input type="hidden" name="form-name" value="newsletter" />
+            <p class="hp"><label>Leave empty <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+            <label for="nl-email" class="visually-hidden">Email address</label>
+            <div class="newsletter__row">
+              <input id="nl-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required />
+              <button type="submit" class="btn btn--primary">Subscribe</button>
+            </div>
+            <p class="newsletter__note" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> Compliora. All rights reserved.</p>
+        <nav aria-label="Footer">
+          <a href="faq.html">Help Center</a>
+          <a href="contact.html?topic=consultation">Book A Consultation</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="to-top" aria-label="Back to top"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-arrow-up"/></svg></button>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

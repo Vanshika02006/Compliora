@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Us | Compliora</title>
+  <meta name="description" content="Who we are and why we help research analysts and firms stay compliant with confidence." />
+  <meta name="theme-color" content="#4356d6" />
+  <meta property="og:title" content="About Us | Compliora" />
+  <meta property="og:description" content="Who we are and why we help research analysts and firms stay compliant with confidence." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo-mark.svg" />
+  <meta property="og:site_name" content="Compliora" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500&family=Roboto:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <script>document.documentElement.classList.replace("no-js", "js");</script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ============ Header ============ -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="logo" aria-label="Compliora home">
+        <img src="assets/icons/logo-mark.svg" alt="" class="logo__icon" width="46" height="46" />
+        <span class="logo__word"><span class="logo__text">Compli<span>ora</span></span><span class="logo__tag">Research Compliance</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Home</a></li>
+          <li><a href="about.html" class="nav__link is-active" aria-current="page">About Us</a></li>
+          <li><a href="services.html" class="nav__link">Our Services</a></li>
+          <li><a href="pricing.html" class="nav__link">Pricing</a></li>
+          <li><a href="faq.html" class="nav__link">FAQ</a></li>
+          <li><a href="contact.html" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a href="contact.html" class="btn btn--primary header__cta">
+          <img src="assets/icons/phone.svg" alt="" width="26" height="26" class="btn__icon" />
+          Contact Us
+        </a>
+        <button type="button" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+          <img src="assets/icons/menu.svg" alt="" width="34" height="34" />
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ Mobile / tablet drawer ============ -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__backdrop" data-close></div>
+    <aside class="drawer__panel" role="dialog" aria-modal="true" aria-label="Menu">
+      <div class="drawer__top">
+        <a href="index.html" class="logo logo--sm" aria-label="Compliora home">
+          <img src="assets/icons/logo-mark.svg" alt="" class="logo__icon" width="34" height="34" />
+          <span class="logo__word"><span class="logo__text">Compli<span>ora</span></span></span>
+        </a>
+        <button type="button" class="drawer__close" aria-label="Close menu" data-close>
+          <img src="assets/icons/close.svg" alt="" width="32" height="32" />
+        </button>
+      </div>
+      <div class="drawer__body">
+        <ul class="drawer__list">
+          <li><a href="index.html" class="drawer__link"><span class="drawer__icon" data-icon="home"></span>Home</a></li>
+          <li><a href="about.html" class="drawer__link is-active" aria-current="page"><span class="drawer__icon" data-icon="about"></span>About Us</a></li>
+          <li><a href="services.html" class="drawer__link"><span class="drawer__icon" data-icon="services"></span>Our Services</a></li>
+          <li><a href="pricing.html" class="drawer__link"><span class="drawer__icon" data-icon="pricing"></span>Pricing</a></li>
+          <li><a href="faq.html" class="drawer__link"><span class="drawer__icon" data-icon="faq"></span>FAQ</a></li>
+          <li><a href="contact.html" class="drawer__link"><span class="drawer__icon" data-icon="contact"></span>Contact</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn--primary btn--block">
+          <img src="assets/icons/phone.svg" alt="" width="26" height="26" class="btn__icon" />
+          Contact Us
+        </a>
+      </div>
+    </aside>
+  </div>
+
+  <main id="main">
+
+    <section class="page-hero" aria-labelledby="page-title">
+      <span class="hero__glow" aria-hidden="true"></span>
+      <canvas class="hero__canvas" data-three="network" data-globe="false" data-density="0.75" aria-hidden="true"></canvas>
+      <div class="page-hero__inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb" data-reveal>
+          <a href="index.html">Home</a><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-chevron-right"/></svg><span aria-current="page">About Us</span>
+        </nav>
+        <h1 id="page-title" data-reveal style="--d:.1s">Your <span class="highlight">Compliance</span> Partner For The Research Community</h1>
+        <p class="lead" data-reveal style="--d:.2s">We started with one belief: great analysts should spend their time on research, not regulatory paperwork. Today we help independent analysts and firms stay compliant with less stress.</p>
+        
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="story-title">
+      <div class="container split">
+        <div class="split__media" data-reveal="left">
+          <img src="assets/images/compliance.png" alt="Analyst reviewing a compliance dashboard" width="708" height="721" loading="lazy" />
+          <div class="float-card" style="left:-4%;bottom:12%"><span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-users"/></svg></span><div><strong data-count="250" data-suffix="+">250+</strong><span>Professionals supported</span></div></div>
+          <div class="float-card" style="right:0;top:6%;animation-delay:-3s"><span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-star"/></svg></span><div><strong data-count="4.8">4.8</strong><span>Average client rating</span></div></div>
+        </div>
+        <div class="split__text" data-reveal="right">
+          <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-sparkle"/></svg>Our Story</span>
+          <h2 class="h2" id="story-title">Built By People Who Understand <span class="text-primary">Research</span></h2>
+          <p class="lead">At Compliora, our team combines regulatory, legal and capital-markets experience. We've seen how easily small compliance gaps turn into penalties and lost trust, and how much time analysts lose trying to keep up with changing rules.</p>
+          <p class="lead">So we built a service that turns compliance into a clear, predictable process: one calendar, one team and no surprises.</p>
+          <ul class="checklist">
+            <li>Specialists in research analyst regulation</li>
+            <li>Fully remote and paperless process</li>
+            <li>A dedicated point of contact for every client</li>
+          </ul>
+          <a href="services.html" class="btn btn--primary">Explore Our Services</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" aria-label="Mission and vision">
+      <div class="container mv-grid">
+        <article class="mv-card mv-card--dark tilt" data-tilt="4" data-reveal="left">
+          <span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-target"/></svg></span>
+          <h3>Our Mission</h3>
+          <p>To make regulatory compliance simple, affordable and stress-free for every research analyst, so integrity becomes effortless.</p>
+        </article>
+        <article class="mv-card tilt" data-tilt="4" data-reveal="right">
+          <span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-eye"/></svg></span>
+          <h3>Our Vision</h3>
+          <p>A research ecosystem where investors can trust every report because the people behind it are well supported, informed and compliant.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="values-title">
+      <div class="container">
+
+        <div class="section-head" data-reveal>
+          <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-handshake"/></svg>Our Values</span>
+          <h2 class="h2" id="values-title">What We <span class="text-primary">Stand For</span></h2>
+          <p class="lead">The principles behind every filing, review and conversation.</p>
+        </div>
+        <div class="values-grid">
+          <article class="value" data-reveal><span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-eye"/></svg></span><h3>Clarity</h3><p>Plain-language guidance with no jargon and no grey areas left unexplained.</p></article>
+          <article class="value" data-reveal style="--d:.1s"><span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-shield"/></svg></span><h3>Integrity</h3><p>We hold ourselves to the same standards we help our clients meet.</p></article>
+          <article class="value" data-reveal style="--d:.2s"><span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-bell"/></svg></span><h3>Proactivity</h3><p>We flag deadlines and rule changes before they become problems.</p></article>
+          <article class="value" data-reveal style="--d:.3s"><span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-handshake"/></svg></span><h3>Partnership</h3><p>Your goals shape our work. We grow with you, from solo analyst to firm.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Partners + stats ============ -->
+    <section class="section section--tint" aria-label="Our numbers">
+      <div class="container">
+        <div class="stats">
+          <div class="stat" data-reveal><span class="stat__num" data-count="250" data-suffix="+">250+</span><span class="stat__label">Professionals Supported</span></div>
+          <div class="stat" data-reveal style="--d:.1s"><span class="stat__num" data-count="4.8">4.8</span><span class="stat__label">Average Client Rating</span></div>
+          <div class="stat" data-reveal style="--d:.2s"><span class="stat__num" data-count="1200" data-suffix="+">1,200+</span><span class="stat__label">Filings Completed</span></div>
+          <div class="stat" data-reveal style="--d:.3s"><span class="stat__num" data-count="24" data-suffix="h">24h</span><span class="stat__label">Average Response Time</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="team-title">
+      <div class="container">
+
+        <div class="section-head" data-reveal>
+          <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-users"/></svg>Our Team</span>
+          <h2 class="h2" id="team-title">The People Behind Your <span class="text-primary">Compliance</span></h2>
+          <p class="lead">A small, senior team, so you always work with an expert.</p>
+        </div>
+        <div class="team-grid">
+          <article class="member" data-reveal><div class="member__photo" aria-hidden="true">CL</div><div class="member__body"><h3 class="member__name">Compliance Lead</h3><p class="member__role">Regulatory strategy &amp; audits</p></div></article>
+          <article class="member" data-reveal style="--d:.1s"><div class="member__photo" aria-hidden="true">LC</div><div class="member__body"><h3 class="member__name">Legal Counsel</h3><p class="member__role">Policies &amp; documentation</p></div></article>
+          <article class="member" data-reveal style="--d:.2s"><div class="member__photo" aria-hidden="true">FS</div><div class="member__body"><h3 class="member__name">Filings Specialist</h3><p class="member__role">Registration &amp; reporting</p></div></article>
+          <article class="member" data-reveal style="--d:.3s"><div class="member__photo" aria-hidden="true">CS</div><div class="member__body"><h3 class="member__name">Client Success</h3><p class="member__role">Onboarding &amp; support</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta section--tint" aria-label="Get started">
+      <div class="container">
+        <div class="cta__box" data-reveal="zoom">
+          <img src="assets/icons/chevrons.svg" alt="" class="cta__chev" aria-hidden="true" />
+          <h2 class="h2">Ready To Make Compliance <span class="highlight-light">Effortless?</span></h2>
+          <p>Book a free 30-minute consultation. We'll review where you stand and map out the next steps, with no obligation.</p>
+          <div class="cta__actions">
+            <a href="contact.html?topic=consultation" class="btn btn--light">Book A Consultation <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-arrow-right"/></svg></a>
+            <a href="pricing.html" class="btn btn--ghost-light">View Pricing</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="logo" aria-label="Compliora home">
+            <img src="assets/icons/logo-mark.svg" alt="" class="logo__icon" width="44" height="44" />
+            <span class="logo__word"><span class="logo__text">Compli<span>ora</span></span><span class="logo__tag">Research Compliance</span></span>
+          </a>
+          <p class="footer__about">Compliance made simple for research analysts and firms, from registration to audit-ready reporting.</p>
+          <div class="socials">
+            <a href="#" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-linkedin"/></svg></a>
+            <a href="#" aria-label="X (Twitter)"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-twitter"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-instagram"/></svg></a>
+            <a href="#" aria-label="YouTube"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-youtube"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h2 class="footer__title">Company</h2>
+          <ul class="footer__links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__title">Services</h2>
+          <ul class="footer__links">
+            <li><a href="services.html#registration">Registration</a></li>
+            <li><a href="services.html#filings">Filings &amp; Reporting</a></li>
+            <li><a href="services.html#audit">Compliance Audits</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__title">Stay Updated</h2>
+          <ul class="footer__contact">
+            <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-mail"/></svg><a href="mailto:hello@example.com">hello@example.com</a></li>
+            <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-phone"/></svg><span>+91 00000 00000</span></li>
+          </ul>
+          <form class="newsletter" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+            <input type="hidden" name="form-name" value="newsletter" />
+            <p class="hp"><label>Leave empty <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+            <label for="nl-email" class="visually-hidden">Email address</label>
+            <div class="newsletter__row">
+              <input id="nl-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required />
+              <button type="submit" class="btn btn--primary">Subscribe</button>
+            </div>
+            <p class="newsletter__note" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> Compliora. All rights reserved.</p>
+        <nav aria-label="Footer">
+          <a href="faq.html">Help Center</a>
+          <a href="contact.html?topic=consultation">Book A Consultation</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="to-top" aria-label="Back to top"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-arrow-up"/></svg></button>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

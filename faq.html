@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FAQ | Compliora</title>
+  <meta name="description" content="Answers to common questions about registration, ongoing compliance, pricing and working with us." />
+  <meta name="theme-color" content="#4356d6" />
+  <meta property="og:title" content="FAQ | Compliora" />
+  <meta property="og:description" content="Answers to common questions about registration, ongoing compliance, pricing and working with us." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo-mark.svg" />
+  <meta property="og:site_name" content="Compliora" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500&family=Roboto:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <script>document.documentElement.classList.replace("no-js", "js");</script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ============ Header ============ -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="logo" aria-label="Compliora home">
+        <img src="assets/icons/logo-mark.svg" alt="" class="logo__icon" width="46" height="46" />
+        <span class="logo__word"><span class="logo__text">Compli<span>ora</span></span><span class="logo__tag">Research Compliance</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Home</a></li>
+          <li><a href="about.html" class="nav__link">About Us</a></li>
+          <li><a href="services.html" class="nav__link">Our Services</a></li>
+          <li><a href="pricing.html" class="nav__link">Pricing</a></li>
+          <li><a href="faq.html" class="nav__link is-active" aria-current="page">FAQ</a></li>
+          <li><a href="contact.html" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a href="contact.html" class="btn btn--primary header__cta">
+          <img src="assets/icons/phone.svg" alt="" width="26" height="26" class="btn__icon" />
+          Contact Us
+        </a>
+        <button type="button" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+          <img src="assets/icons/menu.svg" alt="" width="34" height="34" />
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ Mobile / tablet drawer ============ -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__backdrop" data-close></div>
+    <aside class="drawer__panel" role="dialog" aria-modal="true" aria-label="Menu">
+      <div class="drawer__top">
+        <a href="index.html" class="logo logo--sm" aria-label="Compliora home">
+          <img src="assets/icons/logo-mark.svg" alt="" class="logo__icon" width="34" height="34" />
+          <span class="logo__word"><span class="logo__text">Compli<span>ora</span></span></span>
+        </a>
+        <button type="button" class="drawer__close" aria-label="Close menu" data-close>
+          <img src="assets/icons/close.svg" alt="" width="32" height="32" />
+        </button>
+      </div>
+      <div class="drawer__body">
+        <ul class="drawer__list">
+          <li><a href="index.html" class="drawer__link"><span class="drawer__icon" data-icon="home"></span>Home</a></li>
+          <li><a href="about.html" class="drawer__link"><span class="drawer__icon" data-icon="about"></span>About Us</a></li>
+          <li><a href="services.html" class="drawer__link"><span class="drawer__icon" data-icon="services"></span>Our Services</a></li>
+          <li><a href="pricing.html" class="drawer__link"><span class="drawer__icon" data-icon="pricing"></span>Pricing</a></li>
+          <li><a href="faq.html" class="drawer__link is-active" aria-current="page"><span class="drawer__icon" data-icon="faq"></span>FAQ</a></li>
+          <li><a href="contact.html" class="drawer__link"><span class="drawer__icon" data-icon="contact"></span>Contact</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn--primary btn--block">
+          <img src="assets/icons/phone.svg" alt="" width="26" height="26" class="btn__icon" />
+          Contact Us
+        </a>
+      </div>
+    </aside>
+  </div>
+
+  <main id="main">
+
+    <section class="page-hero" aria-labelledby="page-title">
+      <span class="hero__glow" aria-hidden="true"></span>
+      <canvas class="hero__canvas" data-three="network" data-globe="false" data-density="0.75" aria-hidden="true"></canvas>
+      <div class="page-hero__inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb" data-reveal>
+          <a href="index.html">Home</a><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-chevron-right"/></svg><span aria-current="page">FAQ</span>
+        </nav>
+        <h1 id="page-title" data-reveal style="--d:.1s">How Can We <span class="highlight">Help?</span></h1>
+        <p class="lead" data-reveal style="--d:.2s">Search our most common questions about registration, ongoing compliance, pricing and how we work.</p>
+        
+      </div>
+    </section>
+
+    <section class="section" aria-label="Questions">
+      <div class="container" data-faq>
+        <div class="faq-tools" data-reveal>
+          <div class="faq-search">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-search"/></svg>
+            <label for="faq-q" class="visually-hidden">Search questions</label>
+            <input id="faq-q" type="search" class="faq-search__input" placeholder="Search questions, e.g. “documents” or “refund”" autocomplete="off" />
+          </div>
+          <div class="faq-filters" role="group" aria-label="Filter by category">
+            <button type="button" class="chip" data-cat="all" aria-pressed="true">All</button>
+            <button type="button" class="chip" data-cat="registration" aria-pressed="false">Registration</button>
+            <button type="button" class="chip" data-cat="compliance" aria-pressed="false">Compliance</button>
+            <button type="button" class="chip" data-cat="pricing" aria-pressed="false">Pricing</button>
+            <button type="button" class="chip" data-cat="account" aria-pressed="false">Working With Us</button>
+            <span class="faq-count" aria-live="polite"></span>
+          </div>
+        </div>
+        <div data-reveal style="--d:.1s">
+          <div class="accordion" data-single>
+            <div class="accordion__item is-open" data-cat="registration">
+              <h3><button type="button" class="accordion__trigger" aria-expanded="true" aria-controls="faq-0" id="faq-t0">Who Needs To Register As A Research Analyst?<span class="accordion__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-plus"/></svg></span></button></h3>
+              <div class="accordion__panel" id="faq-0" role="region" aria-labelledby="faq-t0" style="max-height:400px"><p>Generally, anyone who publishes research reports, makes buy, sell or hold recommendations, or offers price targets on securities to the public needs to register with the market regulator. On a free discovery call we look at your activities and confirm exactly what applies to you.</p></div>
+            </div>
+            <div class="accordion__item" data-cat="registration">
+              <h3><button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="faq-1" id="faq-t1">How Long Does The Registration Process Take?<span class="accordion__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-plus"/></svg></span></button></h3>
+              <div class="accordion__panel" id="faq-1" role="region" aria-labelledby="faq-t1"><p>It depends on the regulator's review, but we usually submit applications within 2–3 weeks of receiving complete documents. We then track the application and respond to any queries on your behalf.</p></div>
+            </div>
+            <div class="accordion__item" data-cat="registration">
+              <h3><button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="faq-2" id="faq-t2">What Documents Will I Need?<span class="accordion__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-plus"/></svg></span></button></h3>
+              <div class="accordion__panel" id="faq-2" role="region" aria-labelledby="faq-t2"><p>Typically identity and address proof, qualification and certification records, financial details and information about your business. After onboarding we share a personalised checklist so nothing is missed.</p></div>
+            </div>
+            <div class="accordion__item" data-cat="compliance">
+              <h3><button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="faq-3" id="faq-t3">What Ongoing Compliance Do Research Analysts Have?<span class="accordion__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-plus"/></svg></span></button></h3>
+              <div class="accordion__panel" id="faq-3" role="region" aria-labelledby="faq-t3"><p>Periodic filings, record keeping, disclosures in every report, managing conflicts of interest, annual audits and timely responses to regulatory communication. Your compliance calendar covers all of it.</p></div>
+            </div>
+            <div class="accordion__item" data-cat="compliance">
+              <h3><button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="faq-4" id="faq-t4">Do You Help During An Inspection Or Audit?<span class="accordion__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-plus"/></svg></span></button></h3>
+              <div class="accordion__panel" id="faq-4" role="region" aria-labelledby="faq-t4"><p>Yes. We prepare documentation, run a mock audit beforehand and support you throughout the process. Audit and inspection support is included in the Firm plan and available as an add-on on other plans.</p></div>
+            </div>
+            <div class="accordion__item" data-cat="compliance">
+              <h3><button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="faq-5" id="faq-t5">Can You Review My Research Reports Before Publishing?<span class="accordion__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-plus"/></svg></span></button></h3>
+              <div class="accordion__panel" id="faq-5" role="region" aria-labelledby="faq-t5"><p>Professional and Firm plans include disclosure templates and checks so every report carries the required statements. Detailed pre-publication review is available as an add-on.</p></div>
+            </div>
+            <div class="accordion__item" data-cat="pricing">
+              <h3><button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="faq-6" id="faq-t6">Is There A Setup Or Onboarding Fee?<span class="accordion__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-plus"/></svg></span></button></h3>
+              <div class="accordion__panel" id="faq-6" role="region" aria-labelledby="faq-t6"><p>No hidden fees. Plans are billed monthly or annually. Registration filing is quoted separately because it depends on your situation, and you'll see the quote before anything starts.</p></div>
+            </div>
+            <div class="accordion__item" data-cat="pricing">
+              <h3><button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="faq-7" id="faq-t7">Can I Switch Plans Later?<span class="accordion__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-plus"/></svg></span></button></h3>
+              <div class="accordion__panel" id="faq-7" role="region" aria-labelledby="faq-t7"><p>Yes. You can upgrade or downgrade at any time, and the change applies from your next billing cycle.</p></div>
+            </div>
+            <div class="accordion__item" data-cat="pricing">
+              <h3><button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="faq-8" id="faq-t8">Do You Offer Refunds?<span class="accordion__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-plus"/></svg></span></button></h3>
+              <div class="accordion__panel" id="faq-8" role="region" aria-labelledby="faq-t8"><p>Monthly plans can be cancelled any time before the next cycle. Annual plans can be refunded pro-rata within the first 30 days.</p></div>
+            </div>
+            <div class="accordion__item" data-cat="account">
+              <h3><button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="faq-9" id="faq-t9">How Will I Communicate With My Compliance Team?<span class="accordion__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-plus"/></svg></span></button></h3>
+              <div class="accordion__panel" id="faq-9" role="region" aria-labelledby="faq-t9"><p>By email, scheduled calls and a shared document workspace. Firm clients also get a dedicated compliance manager.</p></div>
+            </div>
+            <div class="accordion__item" data-cat="account">
+              <h3><button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="faq-10" id="faq-t10">Is My Data Kept Confidential?<span class="accordion__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-plus"/></svg></span></button></h3>
+              <div class="accordion__panel" id="faq-10" role="region" aria-labelledby="faq-t10"><p>Yes. Documents are stored in access-controlled systems, shared only with your assigned team and never disclosed without your consent.</p></div>
+            </div>
+            <div class="accordion__item" data-cat="account">
+              <h3><button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="faq-11" id="faq-t11">Do You Work With Analysts Outside Major Cities?<span class="accordion__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-plus"/></svg></span></button></h3>
+              <div class="accordion__panel" id="faq-11" role="region" aria-labelledby="faq-t11"><p>Yes. Our process is fully remote, so we support independent analysts and firms wherever they're based.</p></div>
+            </div>
+          </div></div>
+        <div class="faq-empty" hidden>
+          <p>No questions match your search. Try another word, or ask us directly.</p>
+          <button type="button" class="btn btn--outline faq-clear">Clear Search</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta section--tint" aria-label="Get started">
+      <div class="container">
+        <div class="cta__box" data-reveal="zoom">
+          <img src="assets/icons/chevrons.svg" alt="" class="cta__chev" aria-hidden="true" />
+          <h2 class="h2">Still Have Questions?</h2>
+          <p>Our team usually replies within one business day. Send us a message or book a free call.</p>
+          <div class="cta__actions">
+            <a href="contact.html?topic=consultation" class="btn btn--light">Book A Consultation <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-arrow-right"/></svg></a>
+            <a href="pricing.html" class="btn btn--ghost-light">View Pricing</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="logo" aria-label="Compliora home">
+            <img src="assets/icons/logo-mark.svg" alt="" class="logo__icon" width="44" height="44" />
+            <span class="logo__word"><span class="logo__text">Compli<span>ora</span></span><span class="logo__tag">Research Compliance</span></span>
+          </a>
+          <p class="footer__about">Compliance made simple for research analysts and firms, from registration to audit-ready reporting.</p>
+          <div class="socials">
+            <a href="#" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-linkedin"/></svg></a>
+            <a href="#" aria-label="X (Twitter)"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-twitter"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-instagram"/></svg></a>
+            <a href="#" aria-label="YouTube"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-youtube"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h2 class="footer__title">Company</h2>
+          <ul class="footer__links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__title">Services</h2>
+          <ul class="footer__links">
+            <li><a href="services.html#registration">Registration</a></li>
+            <li><a href="services.html#filings">Filings &amp; Reporting</a></li>
+            <li><a href="services.html#audit">Compliance Audits</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__title">Stay Updated</h2>
+          <ul class="footer__contact">
+            <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-mail"/></svg><a href="mailto:hello@example.com">hello@example.com</a></li>
+            <li><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-phone"/></svg><span>+91 00000 00000</span></li>
+          </ul>
+          <form class="newsletter" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+            <input type="hidden" name="form-name" value="newsletter" />
+            <p class="hp"><label>Leave empty <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+            <label for="nl-email" class="visually-hidden">Email address</label>
+            <div class="newsletter__row">
+              <input id="nl-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required />
+              <button type="submit" class="btn btn--primary">Subscribe</button>
+            </div>
+            <p class="newsletter__note" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> Compliora. All rights reserved.</p>
+        <nav aria-label="Footer">
+          <a href="faq.html">Help Center</a>
+          <a href="contact.html?topic=consultation">Book A Consultation</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="to-top" aria-label="Back to top"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-arrow-up"/></svg></button>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
