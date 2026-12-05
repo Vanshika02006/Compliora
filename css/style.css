@@ -584,8 +584,8 @@ button {
 
 .why__arrow {
   position: absolute;
-  left: 67.003%;   /* 398 / 594 */
-  top: -22.727%;   /* -135 / 594 */
+  left: 83.165%;   /* 494 / 594 */
+  top: -13.636%;   /* -81 / 594 */
   width: 6.397%;   /* 38 / 594 */
   height: auto;
   pointer-events: none;
@@ -876,8 +876,8 @@ button {
 
   .why__arrow {
     display: block;
-    left: 88.921%;  /* 305 / 343 */
-    top: -6.414%;   /* -22 / 343 */
+    left: 90.962%;  /* 312 / 343 */
+    top: 2.915%;    /* 10 / 343 */
     width: 7.872%;  /* 27 / 343 */
   }
 
